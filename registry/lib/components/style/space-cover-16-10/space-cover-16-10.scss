@@ -1,0 +1,6 @@
+// B 站个人空间视频卡片封面默认按 16:9 (56.25%) 展示,
+// 这里恢复为 16:10 (62.5%), 与封面图 CDN 参数的改写配合使用.
+.space-main .bili-video-card__cover,
+.space-main .bili-video-card__cover .bili-cover-card {
+  --bili-cover-card-ratio: 62.5% !important;
+}
